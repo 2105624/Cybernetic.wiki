@@ -19,7 +19,7 @@ Faculty
 * Faculty_Name
 
 Course 
-* Course_Code
+* Course_Code PK
 * Course_Name
 * Course_Description
 * Course_Picture
