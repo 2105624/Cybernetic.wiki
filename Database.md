@@ -22,7 +22,8 @@ Course
 * Course_Code PK
 * Course_Name
 * Course_Description
-* Course_Picture
+* Course_Image
+* Course_Rating
 * Course_Visibility 
 * Course_Instructor FK
 * Course_Faculty FK
@@ -31,3 +32,10 @@ Enrolment
 * Enrolment_ID PK
 * Enrolment_Student FK
 * Enrolment_Instructor FK
+
+Review
+* Review_ID PK
+* Review_Student FK
+* Review_Course FK
+* Review_Rating
+* Review_Description
